@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #e07c4c;
+  --dark: #0f0f12;
+  --surface: #18181d;
+  --muted: #71717a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-dark text-zinc-100 antialiased;
+}
+
+@layer components {
+  .nav-link {
+    @apply text-zinc-400 hover:text-accent transition-colors duration-200;
+  }
+  .nav-link.active {
+    @apply text-accent font-medium;
+  }
+  .section-heading {
+    @apply text-3xl md:text-4xl font-bold tracking-tight;
+  }
+  .card {
+    @apply bg-surface/80 border border-zinc-800/50 rounded-2xl p-6 backdrop-blur-sm;
+  }
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+}
